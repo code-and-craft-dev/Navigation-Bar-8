@@ -8,13 +8,11 @@ A tactile, physics-driven navigation bar featuring a WebGL2 signed distance fiel
 - 🌗 **Dark & Light Themes + Accent Swatches**: Smoked-glass dark and warm paper light modes with WCAG AA contrast-matched ink for Default, Cobalt, Coral, and Sage finishes.
 - 🔗 **Real Hash Routing & Reusable API**: Modular `createGooeyNav(root, options)` API preserving native anchor links, `hashchange` back/forward sync, and `aria-current="page"`.
 - ♿ **Accessible & Responsive**: `ArrowLeft` / `ArrowRight` / `Home` / `End` keyboard navigation, `prefers-reduced-motion` support, and conditional horizontal scrolling on narrow screens.
-- ⚡ **Includes Minimal Build**: Ships both the full WebGL2 showcase (`index.html`) and a compact 2D Canvas + SVG `#goo` version (`minimal/index.html`) with zero dependencies.
+
 
 ## 📁 File Structure
 ```
 navigations/Navigation-8/
 ├── index.html           # Full WebGL2 SDF component & studio demo
-├── minimal/
-│   └── index.html       # Compact 2D Canvas + SVG gooey version
 └── README.md            # Documentation
 ```
